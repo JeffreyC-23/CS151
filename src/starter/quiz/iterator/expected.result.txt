@@ -1,0 +1,62 @@
+D0: Vegetarian BLT, 2.99
+------------- (Fakin') Bacon with lettuce & tomato on whole wheat
+
+D1: BLT, 2.99
+------------- Bacon with lettuce & tomato on whole wheat
+
+D2: Soup of the day, 3.29
+------------- Soup of the day, with a side of potato salad
+
+D3: Hotdog, 3.05
+------------- A hot dog, with saurkraut, relish, onions, topped with cheese
+
+D4: Steamed Veggies and Brown Rice, 3.99
+------------- Steamed vegetables over brown rice
+
+D5: Pasta, 3.89
+------------- Spaghetti with Marinara Sauce, and a slice of sourdough bread
+
+L0: K&B's Pancake Breakfast, 2.99
+------------- Pancakes with scrambled eggs, and toast
+
+L1: Regular Pancake Breakfast, 2.99
+------------- Pancakes with fried eggs, sausage
+
+L2: Blueberry Pancakes, 3.49
+------------- Pancakes made with fresh blueberries, and blueberry syrup
+
+L3: Waffles, 3.59
+------------- Waffles, with your choice of blueberries or strawberries
+
+
+L3: Waffles, 3.59
+------------- Waffles, with your choice of blueberries or strawberries
+
+L2: Blueberry Pancakes, 3.49
+------------- Pancakes made with fresh blueberries, and blueberry syrup
+
+L1: Regular Pancake Breakfast, 2.99
+------------- Pancakes with fried eggs, sausage
+
+L0: K&B's Pancake Breakfast, 2.99
+------------- Pancakes with scrambled eggs, and toast
+
+D5: Pasta, 3.89
+------------- Spaghetti with Marinara Sauce, and a slice of sourdough bread
+
+D4: Steamed Veggies and Brown Rice, 3.99
+------------- Steamed vegetables over brown rice
+
+D3: Hotdog, 3.05
+------------- A hot dog, with saurkraut, relish, onions, topped with cheese
+
+D2: Soup of the day, 3.29
+------------- Soup of the day, with a side of potato salad
+
+D1: BLT, 2.99
+------------- Bacon with lettuce & tomato on whole wheat
+
+D0: Vegetarian BLT, 2.99
+------------- (Fakin') Bacon with lettuce & tomato on whole wheat
+
+

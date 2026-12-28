@@ -1,0 +1,3 @@
+ModernPrinter is printing a document.
+LegacyPrinter is printing a document.
+LegacyPrinter is printing a document.

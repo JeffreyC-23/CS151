@@ -1,0 +1,20 @@
+
+Add MyObserver_0
+Add MyObserver_1
+Add MyObserver_2
+
+MySubject has value set to 100
+MyObserver_0 has Value: 100
+MyObserver_1 has Value: 100
+MyObserver_2 has Value: 100
+
+Remove MyObserver_0
+MySubject has value set to 200
+MyObserver_1 has Value: 200
+MyObserver_2 has Value: 200
+
+Remove MyObserver_1
+MySubject has value set to 300
+MyObserver_2 has Value: 300
+
+Remove MyObserver_2

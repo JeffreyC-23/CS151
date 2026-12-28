@@ -1,0 +1,16 @@
+package starter.state.machine;
+
+public class InitialState implements State {
+    GumballMachine gumballMachine;
+
+    public InitialState(GumballMachine gumballMachine) {
+        this.gumballMachine = gumballMachine;
+    }
+
+    @Override
+    public void makeTransition(char x) {
+        if (x == '1') {
+            gumballMachine.setState(gumballMachine.getFirstState());
+        }
+    }
+}

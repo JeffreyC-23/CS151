@@ -1,0 +1,67 @@
+import java.util.*;
+
+interface WeaponBehavior { 
+	// xxx your codes
+}
+
+class   AxeBehavior implements WeaponBehavior { 
+	// xxx your codes
+}
+
+class SwordBehavior implements WeaponBehavior { 
+	// xxx your codes
+}
+
+class KnifeBehavior implements WeaponBehavior { 
+	// xxx your codes
+}
+
+class BowAndArrowBehavior implements WeaponBehavior { 
+	// xxx your codes
+}
+
+abstract class Character {
+	// xxx your codes
+}
+class King extends Character {
+	// xxx your codes
+}
+
+class Knight extends Character {
+	// xxx your codes
+}
+
+class Queen extends Character {
+	// xxx your codes
+}
+
+class Troll extends Character {
+	// xxx your codes
+}
+
+public class MiniCharacterSimulator {
+	public static void main(String[] args) {
+        SwordBehavior sword = new SwordBehavior();
+        BowAndArrowBehavior bowArrow = new BowAndArrowBehavior();
+        KnifeBehavior knife = new KnifeBehavior();
+          AxeBehavior   axe = new   AxeBehavior();
+		WeaponBehavior stone = () -> "throwing a stone." ;
+		
+		List <WeaponBehavior> weapons = List.of(sword,bowArrow, knife, axe, stone);
+
+		King   king   = new King   ();
+		Queen  queen  = new Queen  ();
+		Knight knight = new Knight ();
+		Troll  troll  = new Troll  ();
+		List <Character> characters = List.of(king, queen,knight, troll);
+
+		System.out.println();
+		for (Character c: characters ) {
+			for (WeaponBehavior w: weapons ) {
+				c.setWeapon (w);
+				c.fight ();
+			}
+			System.out.println();
+		}
+	}
+}

@@ -1,0 +1,16 @@
+Number of words: 576
+Expected: 576
+Longest word: ambidextrously
+Expected: ambidextrously
+Length of longest word: 14
+Expected: 14
+Length 10 count: 424
+Expected: 424
+Length 11 count: 129
+Expected: 129
+Length 12 count: 21
+Expected: 21
+Length 13 count: 1
+Expected: 1
+Length 14 count: 1
+Expected: 1

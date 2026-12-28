@@ -1,0 +1,4 @@
+mary1.txt: 40
+mary3.txt: 91
+mary2.txt: 51
+Combined Total: 182

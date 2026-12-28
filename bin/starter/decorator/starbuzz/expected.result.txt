@@ -1,0 +1,8 @@
+Before adding Condiments:
+Espresso $1.99
+Dark Roast Coffee $0.99
+House Blend Coffee $0.89
+After adding Condiments:
+Espresso, Milk $2.09
+Dark Roast Coffee, Mocha, Mocha, Whip $1.49
+House Blend Coffee, Soy, Mocha, Whip $1.34

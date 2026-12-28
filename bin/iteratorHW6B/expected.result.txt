@@ -1,0 +1,44 @@
+------------ ALL ------------
+Frequency= 98.5, Type=ENGLISH
+Frequency=101.5, Type=ENGLISH
+Frequency=104.5, Type=ENGLISH
+Frequency=100.5, Type=FRENCH
+Frequency=103.5, Type=FRENCH
+Frequency=106.5, Type=FRENCH
+Frequency= 99.5, Type=HINDI
+Frequency=102.5, Type=HINDI
+Frequency=105.5, Type=HINDI
+------------ENGLISH------------
+Frequency= 98.5, Type=ENGLISH
+Frequency=101.5, Type=ENGLISH
+Frequency=104.5, Type=ENGLISH
+------------FRENCH------------
+Frequency=100.5, Type=FRENCH
+Frequency=103.5, Type=FRENCH
+Frequency=106.5, Type=FRENCH
+------------HINDI------------
+Frequency= 99.5, Type=HINDI
+Frequency=102.5, Type=HINDI
+Frequency=105.5, Type=HINDI
+------------ ALL ------------
+Frequency=105.5, Type=HINDI
+Frequency=102.5, Type=HINDI
+Frequency= 99.5, Type=HINDI
+Frequency=106.5, Type=FRENCH
+Frequency=103.5, Type=FRENCH
+Frequency=100.5, Type=FRENCH
+Frequency=104.5, Type=ENGLISH
+Frequency=101.5, Type=ENGLISH
+Frequency= 98.5, Type=ENGLISH
+------------ENGLISH------------
+Frequency=104.5, Type=ENGLISH
+Frequency=101.5, Type=ENGLISH
+Frequency= 98.5, Type=ENGLISH
+------------FRENCH------------
+Frequency=106.5, Type=FRENCH
+Frequency=103.5, Type=FRENCH
+Frequency=100.5, Type=FRENCH
+------------HINDI------------
+Frequency=105.5, Type=HINDI
+Frequency=102.5, Type=HINDI
+Frequency= 99.5, Type=HINDI

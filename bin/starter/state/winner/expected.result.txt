@@ -1,0 +1,126 @@
+
+Mighty Gumball, Inc.
+Java-enabled Standing Gumball Model #2004
+Inventory: 10 gumballs
+Machine is waiting for quarter
+
+
+----- refill -----
+Refill can happen only when gumballs are sold out.
+
+----- insertQuarter -----
+You inserted a quarter
+
+----- insertQuarter -----
+You can't insert another quarter
+
+----- turnCrank -----
+You turned...
+A gumball comes rolling out the slot...
+
+----- insertQuarter -----
+You inserted a quarter
+
+----- turnCrank -----
+You turned...
+A gumball comes rolling out the slot...
+
+Mighty Gumball, Inc.
+Java-enabled Standing Gumball Model #2004
+Inventory: 8 gumballs
+Machine is waiting for quarter
+
+
+----- insertQuarter -----
+You inserted a quarter
+
+----- turnCrank -----
+You turned...
+A gumball comes rolling out the slot...
+A gumball comes rolling out the slot...
+YOU'RE A WINNER! You got two gumballs for your quarter
+
+----- insertQuarter -----
+You inserted a quarter
+
+----- turnCrank -----
+You turned...
+A gumball comes rolling out the slot...
+
+Mighty Gumball, Inc.
+Java-enabled Standing Gumball Model #2004
+Inventory: 5 gumballs
+Machine is waiting for quarter
+
+
+----- insertQuarter -----
+You inserted a quarter
+
+----- turnCrank -----
+You turned...
+A gumball comes rolling out the slot...
+
+----- insertQuarter -----
+You inserted a quarter
+
+----- turnCrank -----
+You turned...
+A gumball comes rolling out the slot...
+A gumball comes rolling out the slot...
+YOU'RE A WINNER! You got two gumballs for your quarter
+
+Mighty Gumball, Inc.
+Java-enabled Standing Gumball Model #2004
+Inventory: 2 gumballs
+Machine is waiting for quarter
+
+
+----- insertQuarter -----
+You inserted a quarter
+
+----- turnCrank -----
+You turned...
+A gumball comes rolling out the slot...
+
+----- insertQuarter -----
+You inserted a quarter
+
+----- turnCrank -----
+You turned...
+A gumball comes rolling out the slot...
+Oops, out of gumballs!
+
+Mighty Gumball, Inc.
+Java-enabled Standing Gumball Model #2004
+Inventory: 0 gumballs
+Machine is sold out
+
+
+----- insertQuarter -----
+You can't insert a quarter, the machine is sold out
+
+----- turnCrank -----
+You turned, but there are no gumballs
+No gumball dispensed
+
+----- insertQuarter -----
+You can't insert a quarter, the machine is sold out
+
+----- turnCrank -----
+You turned, but there are no gumballs
+No gumball dispensed
+
+Mighty Gumball, Inc.
+Java-enabled Standing Gumball Model #2004
+Inventory: 0 gumballs
+Machine is sold out
+
+
+----- refill -----
+The gumball machine was just refilled; its new count is: 10
+
+Mighty Gumball, Inc.
+Java-enabled Standing Gumball Model #2004
+Inventory: 10 gumballs
+Machine is waiting for quarter
+

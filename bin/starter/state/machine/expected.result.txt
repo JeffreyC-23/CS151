@@ -1,0 +1,9 @@
+
+----- The Gumball Machine -----
+Functionality: Detect if a binary number has a pair of 1’s separated by odd number of symbols.
+
+The input 01 is rejected by the machine in 2 step(s)
+The input 0011 is rejected by the machine in 4 step(s)
+The input 10111 is accepted by the machine in 5 step(s)
+The input 010010001 is accepted by the machine in 9 step(s)
+The input 001001001 is accepted by the machine in 9 step(s)
